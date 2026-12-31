@@ -1,0 +1,168 @@
+{
+  "rows": 21380,
+  "columns": 20,
+  "column_names": [
+    "bedrooms",
+    "bathrooms",
+    "sqft_living",
+    "sqft_lot",
+    "floors",
+    "waterfront",
+    "view",
+    "condition",
+    "grade",
+    "sqft_above",
+    "sqft_basement",
+    "property_age",
+    "is_renovated",
+    "has_basement",
+    "sqft_living15",
+    "sqft_lot15",
+    "lat",
+    "long",
+    "zipcode",
+    "price"
+  ],
+  "dtypes": {
+    "bedrooms": "int64",
+    "bathrooms": "float64",
+    "sqft_living": "int64",
+    "sqft_lot": "int64",
+    "floors": "float64",
+    "waterfront": "int64",
+    "view": "int64",
+    "condition": "int64",
+    "grade": "int64",
+    "sqft_above": "int64",
+    "sqft_basement": "int64",
+    "property_age": "int64",
+    "is_renovated": "int64",
+    "has_basement": "int64",
+    "sqft_living15": "int64",
+    "sqft_lot15": "int64",
+    "lat": "float64",
+    "long": "float64",
+    "zipcode": "str",
+    "price": "float64"
+  },
+  "missing_values": {
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "sqft_living": 0,
+    "sqft_lot": 0,
+    "floors": 0,
+    "waterfront": 0,
+    "view": 0,
+    "condition": 0,
+    "grade": 0,
+    "sqft_above": 0,
+    "sqft_basement": 0,
+    "property_age": 0,
+    "is_renovated": 0,
+    "has_basement": 0,
+    "sqft_living15": 0,
+    "sqft_lot15": 0,
+    "lat": 0,
+    "long": 0,
+    "zipcode": 0,
+    "price": 0
+  },
+  "target_stats": {
+    "mean": 518276.81,
+    "median": 450000.0,
+    "std": 284704.34,
+    "min": 78000.0,
+    "max": 1965000.0,
+    "q25": 320000.0,
+    "q75": 635000.0
+  },
+  "unique_zipcodes": 70,
+  "top_correlations": {
+    "grade": 0.6805,
+    "sqft_living": 0.6787,
+    "sqft_living15": 0.6022,
+    "sqft_above": 0.5839,
+    "bathrooms": 0.5078,
+    "lat": 0.3647,
+    "view": 0.3442,
+    "bedrooms": 0.3228,
+    "sqft_basement": 0.2842,
+    "floors": 0.279,
+    "has_basement": 0.1771,
+    "waterfront": 0.1436,
+    "is_renovated": 0.1193,
+    "sqft_lot": 0.0986,
+    "sqft_lot15": 0.0885,
+    "long": 0.0419,
+    "condition": 0.0364,
+    "property_age": -0.0633
+  },
+  "bedrooms_avg_price": [
+    {
+      "bedrooms": 1,
+      "count": 196,
+      "mean_price": 318224.15,
+      "median_price": 299000.0
+    },
+    {
+      "bedrooms": 2,
+      "count": 2758,
+      "mean_price": 399750.76,
+      "median_price": 374000.0
+    },
+    {
+      "bedrooms": 3,
+      "count": 9789,
+      "mean_price": 458971.54,
+      "median_price": 411500.0
+    },
+    {
+      "bedrooms": 4,
+      "count": 6785,
+      "mean_price": 608260.08,
+      "median_price": 545000.0
+    },
+    {
+      "bedrooms": 5,
+      "count": 1540,
+      "mean_price": 700397.33,
+      "median_price": 600000.0
+    },
+    {
+      "bedrooms": 6,
+      "count": 259,
+      "mean_price": 691222.44,
+      "median_price": 635000.0
+    },
+    {
+      "bedrooms": 7,
+      "count": 33,
+      "mean_price": 697879.3,
+      "median_price": 599000.0
+    },
+    {
+      "bedrooms": 8,
+      "count": 10,
+      "mean_price": 694600.0,
+      "median_price": 627500.0
+    },
+    {
+      "bedrooms": 9,
+      "count": 6,
+      "mean_price": 893999.83,
+      "median_price": 817000.0
+    },
+    {
+      "bedrooms": 10,
+      "count": 3,
+      "mean_price": 819333.33,
+      "median_price": 660000.0
+    },
+    {
+      "bedrooms": 11,
+      "count": 1,
+      "mean_price": 520000.0,
+      "median_price": 520000.0
+    }
+  ]
+}

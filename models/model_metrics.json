@@ -1,0 +1,259 @@
+{
+  "algorithm": "Linear Regression",
+  "target_column": "price",
+  "random_state": 42,
+  "test_size": 0.2,
+  "total_samples": 21380,
+  "train_samples": 17104,
+  "test_samples": 4276,
+  "num_input_features": 18,
+  "num_transformed_features": 86,
+  "intercept": 361140.11,
+  "train_metrics": {
+    "mae": 78653.92,
+    "mse": 13094523907.02,
+    "rmse": 114431.31,
+    "r2_score": 0.8402,
+    "mape_percent": 16.82
+  },
+  "test_metrics": {
+    "mae": 79021.93,
+    "mse": 13026661220.07,
+    "rmse": 114134.4,
+    "r2_score": 0.8317,
+    "mape_percent": 16.74
+  },
+  "top_numeric_coefficients": [
+    {
+      "feature": "sqft_living",
+      "coefficient": 125977.12
+    },
+    {
+      "feature": "grade",
+      "coefficient": 62036.31
+    },
+    {
+      "feature": "view",
+      "coefficient": 34266.48
+    },
+    {
+      "feature": "sqft_basement",
+      "coefficient": -26296.8
+    },
+    {
+      "feature": "waterfront",
+      "coefficient": 25228.14
+    },
+    {
+      "feature": "sqft_living15",
+      "coefficient": 23852.67
+    },
+    {
+      "feature": "lat",
+      "coefficient": 17649.98
+    },
+    {
+      "feature": "condition",
+      "coefficient": 17611.65
+    },
+    {
+      "feature": "property_age",
+      "coefficient": 15531.84
+    },
+    {
+      "feature": "floors",
+      "coefficient": -15364.81
+    },
+    {
+      "feature": "bathrooms",
+      "coefficient": 14023.29
+    },
+    {
+      "feature": "sqft_lot",
+      "coefficient": 13489.08
+    },
+    {
+      "feature": "long",
+      "coefficient": -11875.34
+    },
+    {
+      "feature": "bedrooms",
+      "coefficient": -10799.51
+    },
+    {
+      "feature": "is_renovated",
+      "coefficient": 8530.99
+    }
+  ],
+  "top_positive_zipcodes": [
+    {
+      "zipcode": "98039",
+      "coefficient": 860226.68
+    },
+    {
+      "zipcode": "98004",
+      "coefficient": 636277.68
+    },
+    {
+      "zipcode": "98112",
+      "coefficient": 504262.1
+    },
+    {
+      "zipcode": "98040",
+      "coefficient": 467266.03
+    },
+    {
+      "zipcode": "98109",
+      "coefficient": 451053.1
+    }
+  ],
+  "top_negative_zipcodes": [
+    {
+      "zipcode": "98023",
+      "coefficient": -33378.25
+    },
+    {
+      "zipcode": "98092",
+      "coefficient": -25992.38
+    },
+    {
+      "zipcode": "98003",
+      "coefficient": -16375.22
+    },
+    {
+      "zipcode": "98032",
+      "coefficient": -5639.57
+    },
+    {
+      "zipcode": "98198",
+      "coefficient": 703.51
+    }
+  ],
+  "sample_predictions": [
+    {
+      "actual_price": 565000.0,
+      "predicted_price": 530364.23,
+      "error": 34635.77
+    },
+    {
+      "actual_price": 315000.0,
+      "predicted_price": 314972.63,
+      "error": 27.37
+    },
+    {
+      "actual_price": 317000.0,
+      "predicted_price": 306779.64,
+      "error": 10220.36
+    },
+    {
+      "actual_price": 575000.0,
+      "predicted_price": 566790.96,
+      "error": 8209.04
+    },
+    {
+      "actual_price": 305000.0,
+      "predicted_price": 345082.69,
+      "error": -40082.69
+    },
+    {
+      "actual_price": 282000.0,
+      "predicted_price": 371610.56,
+      "error": -89610.56
+    },
+    {
+      "actual_price": 280000.0,
+      "predicted_price": 273199.58,
+      "error": 6800.42
+    },
+    {
+      "actual_price": 829950.0,
+      "predicted_price": 830924.1,
+      "error": -974.1
+    },
+    {
+      "actual_price": 370000.0,
+      "predicted_price": 552175.78,
+      "error": -182175.78
+    },
+    {
+      "actual_price": 355000.0,
+      "predicted_price": 492405.9,
+      "error": -137405.9
+    },
+    {
+      "actual_price": 550000.0,
+      "predicted_price": 528580.22,
+      "error": 21419.78
+    },
+    {
+      "actual_price": 250000.0,
+      "predicted_price": 459461.65,
+      "error": -209461.65
+    },
+    {
+      "actual_price": 360000.0,
+      "predicted_price": 386458.5,
+      "error": -26458.5
+    },
+    {
+      "actual_price": 247000.0,
+      "predicted_price": 227070.31,
+      "error": 19929.69
+    },
+    {
+      "actual_price": 157000.0,
+      "predicted_price": 178561.35,
+      "error": -21561.35
+    },
+    {
+      "actual_price": 425000.0,
+      "predicted_price": 381382.36,
+      "error": 43617.64
+    },
+    {
+      "actual_price": 418000.0,
+      "predicted_price": 583563.01,
+      "error": -165563.01
+    },
+    {
+      "actual_price": 277000.0,
+      "predicted_price": 376472.49,
+      "error": -99472.49
+    },
+    {
+      "actual_price": 610000.0,
+      "predicted_price": 582142.19,
+      "error": 27857.81
+    },
+    {
+      "actual_price": 328500.0,
+      "predicted_price": 441928.36,
+      "error": -113428.36
+    },
+    {
+      "actual_price": 745000.0,
+      "predicted_price": 909927.42,
+      "error": -164927.42
+    },
+    {
+      "actual_price": 621000.0,
+      "predicted_price": 673212.93,
+      "error": -52212.93
+    },
+    {
+      "actual_price": 760000.0,
+      "predicted_price": 688457.37,
+      "error": 71542.63
+    },
+    {
+      "actual_price": 449400.0,
+      "predicted_price": 449500.72,
+      "error": -100.72
+    },
+    {
+      "actual_price": 380000.0,
+      "predicted_price": 409061.07,
+      "error": -29061.07
+    }
+  ]
+}
